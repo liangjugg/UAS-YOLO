@@ -1,0 +1,13 @@
+#path: datasets  # 数据集所在路径
+path: D:/myLab/datasets/Tinyperson
+train: train/images # 数据集路径下的train.txt
+val:   val/images # 数据集路径下的val.txt
+test:  test/images  # 数据集路径下的test.txt
+
+# Classes
+nc: 2   # Tinyperson数据集有10个类别
+names:
+  0: earth_person
+  1: sea_person
+
+

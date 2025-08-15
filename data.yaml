@@ -1,0 +1,20 @@
+#path: datasets  # 数据集所在路径
+path: D:/myLab/datasets
+train: VisDrone2019-train/images # 数据集路径下的train.txt
+val:  VisDrone2019-val/images # 数据集路径下的val.txt
+test: VisDrone2019-test/images  # 数据集路径下的test.txt
+
+# Classes
+nc: 10   # VisDrone2019数据集有10个类别
+names:
+  0: pedestrian
+  1: person
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
+
